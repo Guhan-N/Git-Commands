@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master GitHub Commands</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="background-glow"></div>
+    
+    <header>
+        <div class="container">
+            <h1>Git<span class="highlight">Hub</span> Commands</h1>
+            <p class="subtitle">Master the basics of version control</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Essentials Section -->
+        <section id="essentials">
+            <h2 class="section-title">Essentials</h2>
+            <div class="card-grid">
+                
+                <div class="command-card" data-cmd="git init">
+                    <div class="card-header">
+                        <h3>Initialize</h3>
+                        <span class="badge">Start</span>
+                    </div>
+                    <p class="description">Create a new Git repository in your current folder.</p>
+                    <div class="code-block">
+                        <code>git init</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="command-card" data-cmd="git clone <url>">
+                    <div class="card-header">
+                        <h3>Clone</h3>
+                        <span class="badge">Setup</span>
+                    </div>
+                    <p class="description">Download a project and its entire version history.</p>
+                    <div class="code-block">
+                        <code>git clone &lt;url&gt;</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="command-card" data-cmd="git add .">
+                    <div class="card-header">
+                        <h3>Add</h3>
+                        <span class="badge">Stage</span>
+                    </div>
+                    <p class="description">Stage all changes in the directory for the next commit.</p>
+                    <div class="code-block">
+                        <code>git add .</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="command-card" data-cmd='git commit -m "message"'>
+                    <div class="card-header">
+                        <h3>Commit</h3>
+                        <span class="badge">Save</span>
+                    </div>
+                    <p class="description">Save your staged changes to the history.</p>
+                    <div class="code-block">
+                        <code>git commit -m "message"</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="command-card" data-cmd="git push origin main">
+                    <div class="card-header">
+                        <h3>Push</h3>
+                        <span class="badge">Sync</span>
+                    </div>
+                    <p class="description">Upload your local commits to the remote repository.</p>
+                    <div class="code-block">
+                        <code>git push origin main</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Branching Section -->
+        <section id="branching">
+            <h2 class="section-title">Branching & Merging</h2>
+            <div class="card-grid">
+                
+                <div class="command-card" data-cmd="git branch">
+                    <div class="card-header">
+                        <h3>List Branches</h3>
+                        <span class="badge">View</span>
+                    </div>
+                    <p class="description">List all the branches in your repository.</p>
+                    <div class="code-block">
+                        <code>git branch</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="command-card" data-cmd="git checkout -b <branch>">
+                    <div class="card-header">
+                        <h3>New Branch</h3>
+                        <span class="badge">Create</span>
+                    </div>
+                    <p class="description">Create a new branch and switch to it immediately.</p>
+                    <div class="code-block">
+                        <code>git checkout -b &lt;branch&gt;</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="command-card" data-cmd="git switch <branch>">
+                    <div class="card-header">
+                        <h3>Switch</h3>
+                        <span class="badge">Navigate</span>
+                    </div>
+                    <p class="description">Switch context to another existing branch.</p>
+                    <div class="code-block">
+                        <code>git switch &lt;branch&gt;</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="command-card" data-cmd="git merge <branch>">
+                    <div class="card-header">
+                        <h3>Merge</h3>
+                        <span class="badge">Combine</span>
+                    </div>
+                    <p class="description">Merge the specified branch into the current one.</p>
+                    <div class="code-block">
+                        <code>git merge &lt;branch&gt;</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Utility Section -->
+        <section id="utility">
+            <h2 class="section-title">Inspection & Utility</h2>
+            <div class="card-grid">
+
+                <div class="command-card" data-cmd="git status">
+                    <div class="card-header">
+                        <h3>Status</h3>
+                        <span class="badge">Check</span>
+                    </div>
+                    <p class="description">Show the working tree status.</p>
+                    <div class="code-block">
+                        <code>git status</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="command-card" data-cmd="git log">
+                    <div class="card-header">
+                        <h3>Log</h3>
+                        <span class="badge">History</span>
+                    </div>
+                    <p class="description">Show commit logs and history.</p>
+                    <div class="code-block">
+                        <code>git log</code>
+                        <button class="copy-btn" aria-label="Copy to clipboard">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built for learning.</p>
+    </footer>
+
+</body>
+</html>
